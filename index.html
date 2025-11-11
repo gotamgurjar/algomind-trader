@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Welcome to AlgoMind Trader</title>
+  <style>
+    :root{
+      --bg1:#060b19; 
+      --bg2:#0e1429; 
+      --accent:#00ff99; 
+      --text:#e0e8f9; 
+      --muted:#94a3b8;
+      --glass:rgba(255,255,255,0.05);
+      font-family:'Poppins',sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{
+      background:radial-gradient(circle at top left,#09142a,#000814 70%),url('https://images.unsplash.com/photo-1641981669329-77d7f7a5a70b?auto=format&fit=crop&w=1920&q=80') no-repeat center/cover;
+      color:var(--text);
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      text-align:center;
+    }
+    header{
+      margin-top:40px;
+    }
+    header h1{
+      font-size:2.5rem;
+      background:linear-gradient(90deg,var(--accent),#06b6d4);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+    header p{
+      color:var(--muted);
+      font-size:1rem;
+      margin-top:6px;
+    }
+    section{
+      background:var(--glass);
+      backdrop-filter:blur(10px);
+      border-radius:16px;
+      padding:30px;
+      margin:24px;
+      width:90%;
+      max-width:700px;
+      box-shadow:0 0 25px rgba(0,0,0,0.3);
+      animation:fadeIn 1s ease;
+    }
+    @keyframes fadeIn{
+      from{opacity:0; transform:translateY(20px);}
+      to{opacity:1; transform:translateY(0);}
+    }
+    h2{
+      color:var(--accent);
+      margin-bottom:10px;
+      font-size:1.6rem;
+    }
+    p{line-height:1.6;}
+    .skills{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:10px;
+    }
+    .skill{
+      background:linear-gradient(90deg,#06b6d4,var(--accent));
+      color:#000;
+      padding:8px 14px;
+      border-radius:20px;
+      font-weight:600;
+      font-size:0.9rem;
+    }
+    .contact a{
+      display:block;
+      color:var(--accent);
+      text-decoration:none;
+      font-weight:600;
+      margin:8px 0;
+    }
+    footer{
+      margin-top:auto;
+      padding:20px;
+      color:var(--muted);
+      font-size:0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to AlgoMind Trader</h1>
+    <p>Smart • Technical • Automated Trading Insights</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      👋 Hi! Main <strong>Gotam Gurjar</strong> — ek passionate trader aur algorithmic system developer hoon.
+      Mujhe trading automation, chart analysis aur strategy building me kaafi experience hai.
+      Mera goal hai smart, rule-based trading ke zariye consistent results achieve karna.
+    </p>
+
+    <div class="skills">
+      <div class="skill">Algo Trading</div>
+      <div class="skill">Python</div>
+      <div class="skill">TradingView Pine Script</div>
+      <div class="skill">Technical Analysis</div>
+      <div class="skill">Backtesting</div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <p>Mujhse seedha contact karne ke liye niche diye gaye options use karein:</p>
+    <a href="https://wa.me/918426050692" target="_blank">📱 WhatsApp: +91 84260 50692</a>
+    <a href="mailto:gotamgurjar6@gmail.com">✉️ Email: gotamgurjar6@gmail.com</a>
+  </section>
+
+  <footer>© 2025 AlgoMind Trader — Designed by Gotam Gurjar</footer>
+
+</body>
+</html>

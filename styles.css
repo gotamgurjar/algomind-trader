@@ -1,0 +1,6 @@
+/* styles.css */
+body { font-family: Arial, sans-serif; margin: 24px; background:#f6f8fb; color:#111; }
+header h1 { color:#0b5ed7; }
+input { display:block; margin:8px 0; padding:8px; width:300px; }
+button { padding:8px 12px; background:#0b5ed7; color:white; border:none; border-radius:6px; cursor:pointer; }
+#status { margin-top:8px; color:green; }
